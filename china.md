@@ -5,3 +5,7 @@ arroz frito
 pollo agridulce 
 arroz chino
 rana
+bebidas:
+bedida china1
+bebida china2
+agua
