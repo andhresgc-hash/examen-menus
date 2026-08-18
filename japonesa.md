@@ -4,3 +4,7 @@
 sushi 
 sashimi 
 ramen
+bebidas
+sake
+agua
+jugo1
