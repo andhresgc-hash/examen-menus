@@ -9,4 +9,4 @@ bebidas:
 bedida china1
 bebida china2
 agua
-recomendacion el plato de rana es para valientes
+recomedacion: el plato de rana es para valientes
