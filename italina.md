@@ -5,4 +5,9 @@
 - pizza
 - pasta
 - sopa de tomate
+#bebidas
+vino
+sangria
+agua
+
 
