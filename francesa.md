@@ -5,3 +5,7 @@ plato1
 plato2
 postre frutas
 pan frances
+#bebidas
+vino
+cafe
+agua
