@@ -8,4 +8,4 @@ carne de lentejas
 bebida medi1
 bebida medi2
 bebida medi3
-
+recomendaciones: la ensalada es muy saludable 
